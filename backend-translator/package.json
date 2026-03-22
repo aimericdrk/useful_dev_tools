@@ -1,0 +1,39 @@
+{
+    "name": "i18n-translation-manager",
+    "version": "1.0.0",
+    "description": "Beautiful CLI tool for managing i18n translations with OpenAI integration",
+    "main": "index.js",
+    "bin": {
+        "i18n-manager": "./bin/cli.js"
+    },
+    "scripts": {
+        "start": "node bin/cli.js",
+        "dev": "node bin/cli.js",
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [
+        "i18n",
+        "translation",
+        "cli",
+        "openai",
+        "internationalization"
+    ],
+    "author": "Aimeric",
+    "license": "MIT",
+    "dependencies": {
+        "@clack/prompts": "^0.7.0",
+        "dotenv": "^17.2.3",
+        "chalk": "^5.3.0",
+        "openai": "^4.20.1",
+        "ora": "^7.0.1",
+        "fs-extra": "^11.2.0"
+    },
+    "engines": {
+        "node": ">=16.0.0"
+    },
+    "files": [
+        "bin/",
+        "lib/",
+        "README.md"
+    ]
+}
